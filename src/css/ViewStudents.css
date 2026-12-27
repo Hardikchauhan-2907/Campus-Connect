@@ -1,0 +1,120 @@
+/* Main Page */
+.students-page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  padding: 35px;
+}
+
+/* Header */
+.students-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.students-header h1 {
+  color: #1e293b;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.students-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.students-count {
+  background: #e8efff;
+  color: #2563eb;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Table Container */
+.students-table-container {
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+}
+
+/* Table */
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.students-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 17px 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.students-table td {
+  padding: 18px 20px;
+  color: #64748b;
+  font-size: 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.students-table tbody tr:hover {
+  background: #f8faff;
+}
+
+.students-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.student-name {
+  color: #1e293b !important;
+  font-weight: 600;
+}
+
+/* Role Badge */
+.student-role {
+  display: inline-block;
+  background: #dcfce7;
+  color: #15803d;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Empty State */
+.students-empty {
+  background: white;
+  padding: 50px 20px;
+  text-align: center;
+  color: #64748b;
+  border-radius: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .students-page {
+    padding: 20px 12px;
+  }
+
+  .students-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .students-header h1 {
+    font-size: 23px;
+  }
+
+  .students-table {
+    min-width: 600px;
+  }
+}

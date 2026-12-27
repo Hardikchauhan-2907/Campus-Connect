@@ -1,0 +1,269 @@
+
+.profile-container {
+  min-height: 100vh;
+  background: #f5f7fc;
+  padding: 40px 6%;
+  font-family: Arial, sans-serif;
+  color: #17233c;
+}
+
+.profile-card {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: 0 5px 20px rgba(20, 35, 70, 0.05);
+}
+
+/* Header */
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #e9edf4;
+}
+
+.profile-avatar {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: #315fea;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.profile-header h1 {
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.profile-header p {
+  color: #718096;
+  margin: 0 0 10px;
+}
+
+.profile-role {
+  display: inline-block;
+  background: #e8efff;
+  color: #315fea;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Sections */
+
+.profile-section {
+  padding: 25px 0;
+  border-bottom: 1px solid #e9edf4;
+}
+
+.profile-section h3 {
+  font-size: 19px;
+  margin: 0 0 20px;
+}
+
+/* Academic Details */
+
+.profile-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.profile-detail {
+  background: #f8faff;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.profile-detail span {
+  display: block;
+  color: #718096;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.profile-detail p {
+  margin: 0;
+  font-weight: 600;
+  color: #263653;
+}
+
+/* Skills */
+
+.profile-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.profile-skills span {
+  background: #e8efff;
+  color: #315fea;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.profile-bio {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* Resume */
+
+.resume-section input {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  padding: 12px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+.resume-section a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #315fea;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.resume-section a:hover {
+  text-decoration: underline;
+}
+
+.upload-resume-btn,
+.edit-profile-btn,
+.save-profile-btn,
+.cancel-profile-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.upload-resume-btn,
+.edit-profile-btn,
+.save-profile-btn {
+  background: #315fea;
+  color: white;
+}
+
+.upload-resume-btn:hover,
+.edit-profile-btn:hover,
+.save-profile-btn:hover {
+  background: #214bc9;
+}
+
+.upload-resume-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.edit-profile-btn {
+  margin-top: 25px;
+}
+
+.view{
+    margin: 20px;
+    font-size: large;
+    font-family:sans-serif;
+}
+/* Edit Form */
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-form label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.profile-form input,
+.profile-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.profile-form input:focus,
+.profile-form textarea:focus {
+  border-color: #315fea;
+}
+
+.profile-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.cancel-profile-btn {
+  background: #e9edf4;
+  color: #334155;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .profile-container {
+    padding: 20px 12px;
+  }
+
+  .profile-card {
+    padding: 22px 18px;
+  }
+
+  .profile-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .profile-avatar {
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+    flex-shrink: 0;
+  }
+
+  .profile-header h1 {
+    font-size: 21px;
+  }
+
+  .profile-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-actions {
+    flex-direction: column;
+  }
+}

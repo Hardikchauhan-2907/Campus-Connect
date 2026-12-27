@@ -1,0 +1,192 @@
+/* Main Page */
+.manage-applications-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f4f6fb;
+}
+
+/* Header */
+.manage-applications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.manage-applications-header h1 {
+  font-size: 28px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.manage-applications-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+.application-count {
+  background: #e8efff;
+  color: #2563eb;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Applications List */
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Application Card */
+.admin-application-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  border: 1px solid #edf0f5;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-application-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* Top Section */
+.admin-application-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.admin-application-top h3,
+.admin-internship-info h3 {
+  color: #1e293b;
+  font-size: 18px;
+  margin: 7px 0;
+}
+
+.admin-application-top p,
+.admin-internship-info p,
+.admin-application-footer p {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Labels */
+.application-label {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Internship Details */
+.admin-internship-info {
+  padding: 20px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+/* Status Badge */
+.admin-status-badge {
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-status-badge.applied {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.admin-status-badge.shortlisted {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.admin-status-badge.accepted {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.admin-status-badge.rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Footer */
+.admin-application-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  gap: 20px;
+}
+
+.status-control {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.status-control label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.status-control select {
+  min-width: 180px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+  color: #334155;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.status-control select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Empty State */
+.applications-empty {
+  background: white;
+  padding: 50px;
+  text-align: center;
+  color: #64748b;
+  border-radius: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .manage-applications-page {
+    padding: 20px 12px;
+  }
+
+  .manage-applications-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .admin-application-top,
+  .admin-application-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .status-control,
+  .status-control select {
+    width: 100%;
+  }
+}

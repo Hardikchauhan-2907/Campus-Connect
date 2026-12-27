@@ -1,0 +1,83 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.applications-container {
+  min-height: 100vh;
+  padding: 0px 45px;
+  background-color: #f4f6fa;
+}
+
+.applications-container h1 {
+  color: #172554;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.application-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.application-info h2 {
+  color: #172554;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.application-info p {
+  color: #64748b;
+  margin: 7px 0;
+}
+
+.application-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.application-footer p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.status-badge {
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.applied {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-badge.shortlisted {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status-badge.accepted {
+  background: #f3e8ff;
+  color: #7e22ce;
+}
+
+@media (max-width: 600px) {
+  .applications-container {
+    padding: 22px 16px;
+  }
+}

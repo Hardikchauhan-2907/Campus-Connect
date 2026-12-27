@@ -1,0 +1,169 @@
+
+/* Saved Internships Page */
+
+.saved-container {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #f5f7fc;
+  color: #17233c;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.saved-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.saved-header h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+  color: #17233c;
+}
+
+.saved-header p {
+  color: #718096;
+  font-size: 15px;
+  margin: 0;
+}
+
+.saved-count {
+  background: #edf2ff;
+  color: #315fea;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Grid */
+
+.saved-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Card */
+
+.saved-card {
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 3px 12px rgba(20, 35, 70, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: 0.2s ease;
+}
+
+.saved-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(20, 35, 70, 0.10);
+}
+
+.saved-card h2 {
+  font-size: 21px;
+  margin: 0 0 8px;
+  color: #17233c;
+}
+
+.saved-company {
+  color: #315fea;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 22px;
+}
+
+/* Details */
+
+.saved-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 0;
+  border-top: 1px solid #edf0f5;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.saved-details p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Actions */
+
+.saved-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+.saved-apply-btn,
+.saved-remove-btn {
+  flex: 1;
+  padding: 12px 10px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.saved-apply-btn {
+  background: #315fea;
+  border: 1px solid #315fea;
+  color: white;
+}
+
+.saved-apply-btn:hover {
+  background: #244bc4;
+}
+
+.saved-remove-btn {
+  background: white;
+  color: #dc3545;
+  border: 1px solid #f0c7cb;
+}
+
+.saved-remove-btn:hover {
+  background: #fff1f2;
+  border-color: #dc3545;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .saved-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .saved-container {
+    padding: 28px 18px;
+  }
+
+  .saved-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .saved-header h1 {
+    font-size: 26px;
+  }
+
+  .saved-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .saved-card {
+    padding: 20px;
+  }
+}

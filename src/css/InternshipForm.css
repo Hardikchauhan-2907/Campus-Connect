@@ -1,0 +1,136 @@
+/* Page container */
+.internship-form-page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  padding: 40px 20px;
+}
+
+/* Form card */
+.internship-form-container {
+  max-width: 750px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.internship-form-container h1 {
+  color: #1e293b;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+/* Form layout */
+.internship-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.internship-form label {
+  color: #334155;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.internship-form input,
+.internship-form textarea,
+.internship-form select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #334155;
+  background: #ffffff;
+  outline: none;
+  transition: 0.2s;
+  font-family: inherit;
+}
+
+.internship-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.internship-form input:focus,
+.internship-form textarea:focus,
+.internship-form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Buttons */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.form-submit-btn {
+  flex: 1;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form-submit-btn:hover {
+  background: #1d4ed8;
+}
+
+.form-cancel-btn {
+  padding: 13px 25px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #475569;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-cancel-btn:hover {
+  background: #f1f5f9;
+}
+
+/* Error message */
+.form-error {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+  .internship-form-page {
+    padding: 20px 12px;
+  }
+
+  .internship-form-container {
+    padding: 22px 18px;
+  }
+
+  .internship-form-container h1 {
+    font-size: 23px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+}
