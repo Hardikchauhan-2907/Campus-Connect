@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Routes, Route, Navigate, useNavigate } from "react-router-dom";
 import "./App.css";
+import API_URL from "./confg/api.js";
 
 import Login from "./Components/Login.jsx";
 import Register from "./Components/Register.jsx";
